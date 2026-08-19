@@ -42,7 +42,7 @@ Product Engineering
 
 ### Backend
 
-![Java](https://img.shields.io/badge/Java_25-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)
+![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot_4-6DB33F?style=flat-square\&logo=springboot\&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square\&logo=springsecurity\&logoColor=white)
 ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square\&logo=gradle\&logoColor=white)
